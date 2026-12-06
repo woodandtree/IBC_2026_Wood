@@ -1,0 +1,145 @@
+State,Year (November),Average Temperature (F),Precipitation (in)
+Alabama,2020,58.4,2.75
+Alabama,2021,52.2,1.19
+Alabama,2022,55.3,4.83
+Arizona,2020,53.5,0.27
+Arizona,2021,55.8,0.05
+Arizona,2022,46.1,0.42
+Arkansas,2020,54,1.94
+Arkansas,2021,49.4,2.12
+Arkansas,2022,49.8,4.51
+California,2020,50.9,1.19
+California,2021,54.8,0.95
+California,2022,46.8,2
+Colorado,2020,38.5,0.85
+Colorado,2021,40.7,0.37
+Colorado,2022,31.6,0.9
+Connecticut,2020,45.4,4.51
+Connecticut,2021,41,1.99
+Connecticut,2022,45.2,3.09
+Delaware,2020,51.8,5.84
+Delaware,2021,45.1,0.88
+Delaware,2022,49.8,2.91
+Florida,2020,70.8,3.85
+Florida,2021,63.4,2.88
+Florida,2022,69.7,3.74
+Georgia,2020,60.4,2.99
+Georgia,2021,52.7,1.13
+Georgia,2022,57.5,3.96
+Idaho,2020,32.7,2.43
+Idaho,2021,36.7,2.17
+Idaho,2022,26.4,2.91
+Illinois,2020,47.1,2.95
+Illinois,2021,40.9,0.86
+Illinois,2022,43,1.82
+Indiana,2020,46.7,3.02
+Indiana,2021,40,1.43
+Indiana,2022,43.1,1.6
+Iowa,2020,42,2.09
+Iowa,2021,39.2,0.98
+Iowa,2022,37.1,2.04
+Kansas,2020,48.1,1.31
+Kansas,2021,46.7,0.39
+Kansas,2022,41.1,1.49
+Kentucky,2020,49.9,2.23
+Kentucky,2021,43.4,1.98
+Kentucky,2022,46.8,2.58
+Louisiana,2020,61.9,3.57
+Louisiana,2021,56.4,1.33
+Louisiana,2022,58.2,6.74
+Maine,2020,37,3.83
+Maine,2021,35.3,3.28
+Maine,2022,37.4,4.52
+Maryland,2020,50.9,4.76
+Maryland,2021,44.4,0.98
+Maryland,2022,48.8,2.92
+Massachusetts,2020,44.7,3.8
+Massachusetts,2021,40.8,2.29
+Massachusetts,2022,44.6,3.22
+Michigan,2020,41.1,2.17
+Michigan,2021,36.3,1.76
+Michigan,2022,38.6,2.45
+Minnesota,2020,33.9,1.13
+Minnesota,2021,32.2,1.21
+Minnesota,2022,30,1.81
+Mississippi,2020,58.4,2.84
+Mississippi,2021,52.7,1.26
+Mississippi,2022,55,5.43
+Missouri,2020,44.3,3.04
+Missouri,2021,45.5,1.04
+Missouri,2022,49.6,3.2
+Montana,2020,32.8,1.23
+Montana,2021,36.2,0.99
+Montana,2022,22.7,1.36
+Nebraska,2020,42.6,0.81
+Nebraska,2021,42.6,0.31
+Nebraska,2022,34.6,0.31
+Nevada,2020,40.5,0.72
+Nevada,2021,45.2,0.18
+Nevada,2022,34.3,1
+New Hampshire,2020,38.5,3.08
+New Hampshire,2021,35.9,2.85
+New Hampshire,2022,39.5,3.58
+New Jersey,2020,49.2,4.09
+New Jersey,2021,43.6,1.01
+New Jersey,2022,47.6,2.88
+New Mexico,2020,47.5,0.28
+New Mexico,2021,47.6,0.1
+New Mexico,2022,40.1,0.37
+New York,2020,41.9,2.78
+New York,2021,37,2.67
+New York,2022,41,3.87
+North Carolina,2020,54.8,6.15
+North Carolina,2021,48.1,0.91
+North Carolina,2022,53.2,4.12
+North Dakota,2020,31.8,0.11
+North Dakota,2021,32.6,0.45
+North Dakota,2022,23.1,0.7
+Ohio,2020,46.4,2.51
+Ohio,2021,40.5,1.56
+Ohio,2022,43.9,2.8
+Oklahoma,2020,53.5,1.1
+Oklahoma,2021,51.2,0.9
+Oklahoma,2022,47.3,2.66
+Oregon,2020,38.3,4.6
+Oregon,2021,33.7,3.86
+Oregon,2022,41.9,4.13
+Pennsylvania,2020,44.8,2.97
+Pennsylvania,2021,39,1.73
+Pennsylvania,2022,42.8,3.9
+Rhode Island,2020,47.5,5.38
+Rhode Island,2021,42.9,2.21
+Rhode Island,2022,46.8,3.08
+South Carolina,2020,59.3,4.49
+South Carolina,2021,51.6,0.91
+South Carolina,2022,57,3.66
+South Dakota,2020,38.6,0.36
+South Dakota,2021,38.2,0.24
+South Dakota,2022,29.2,0.49
+Tennessee,2020,51.9,1.98
+Tennessee,2021,45.6,1.68
+Tennessee,2022,49,3.52
+Texas,2020,60.6,0.95
+Texas,2021,57.3,1.16
+Texas,2022,54,2.74
+Utah,2020,38.8,0.73
+Utah,2021,42.5,0.25
+Utah,2022,32.5,1.26
+Vermont,2020,37.9,2.91
+Vermont,2021,34.3,3.31
+Vermont,2022,38.6,3.66
+Virginia,2020,51.3,5.15
+Virginia,2021,44.5,0.94
+Virginia,2022,49,4.03
+Washington,2020,37.6,6.4
+Washington,2021,39.9,9.22
+Washington,2022,32.1,6.13
+West Virginia,2020,47.5,2.72
+West Virginia,2021,40.9,1.32
+West Virginia,2022,44.9,3.56
+Wisconsin,2020,38.6,2.06
+Wisconsin,2021,33.9,1.24
+Wisconsin,2022,35.3,3.07
+Wyoming,2020,33.1,0.69
+Wyoming,2021,36.6,0.54
+Wyoming,2022,25.1,1.22
