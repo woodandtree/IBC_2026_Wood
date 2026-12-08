@@ -232,10 +232,4 @@
 ###### done
     [woodzoe@tinkercliffs2 woodzoe_A2]$ squeue
 ###### watch the queue to see the jobs running
-    [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
-    45
-###### match anything with .log in ls and list the number of lines in occurs
-###### because each job gives one .log we can count if all the jobs ran
-    [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
-    58
 ###### all jobs ran
