@@ -1,512 +1,241 @@
-Question 3ABC
-PS C:\Users\woodZ> ssh woodzoe@tinkercliffs.arc.vt.edu
+# Question 1A
 
-[woodzoe@tinkercliffs2 ~]$ pwd
-/home/woodzoe
-[woodzoe@tinkercliffs2 ~]$ cd /scratch/marquezlab/BIOL2214/
-[woodzoe@tinkercliffs2 BIOL2214]$ ls
-Alexei_Clark_A2       KaitlynNichols   software
-download_clean_qc.sh  KathyPorras      Sydney_Omo
-Gomez                 PraveenKumar_A2  SylviaHieber
-GrantDyeA2            R_Marquez
-IndigoBW              SampleList.txt
-[woodzoe@tinkercliffs2 BIOL2214]$ mkdir woodzoe_A2
-[woodzoe@tinkercliffs2 BIOL2214]$ ls
-Alexei_Clark_A2       KaitlynNichols   software
-download_clean_qc.sh  KathyPorras      Sydney_Omo
-Gomez                 PraveenKumar_A2  SylviaHieber
-GrantDyeA2            R_Marquez        woodzoe_A2
-IndigoBW              SampleList.txt
-[woodzoe@tinkercliffs2 BIOL2214]$ cd woodzoe_A2/
-[woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat SampleList.txt;
-> do
-> sbatch --account biol2214\ --cpus-per-task 2 --mem 8G\ --export sample=$sample download_clean_qc.sh
-> ^C
-[woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat SampleList.txt`;
-> do
-> sbatch --cpus-per-task 2 --mem 8G --export sample=$sample download_clean_qc.sh
-> done
-cat: SampleList.txt: No such file or directory
-[woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat ../SampleList.txt`; do sbatch --cpus-per-task 2 --mem 8G --export sample=$sample ../download_clean_qc.sh; done
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-sbatch: error: You must specify an account using the '--account=<accountname>' option.
-sbatch: error: See your accounts at: https://coldfront.arc.vt.edu/allocation/
-sbatch: error: Batch job submission failed: Unspecified error
-[woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat ../SampleList.txt`; do sbatch --biol2214 --cpus-per-task 2 --mem 8G --export s
-ample=$sample ../download_clean_qc.sh; done
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-sbatch: unrecognized option '--biol2214'
-Try "sbatch --help" for more information
-[woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat ../SampleList.txt`; do sbatch --account biol2214 --cpus-per-task 2 --mem 8G --
-export sample=$sample ../download_clean_qc.sh; done
-Submitted batch job 9363102
-Submitted batch job 9363103
-Submitted batch job 9363104
-Submitted batch job 9363105
-Submitted batch job 9363106
-Submitted batch job 9363107
-Submitted batch job 9363108
-Submitted batch job 9363109
-Submitted batch job 9363110
-Submitted batch job 9363111
-Submitted batch job 9363112
-Submitted batch job 9363113
-Submitted batch job 9363114
-Submitted batch job 9363115
-Submitted batch job 9363116
-Submitted batch job 9363117
-Submitted batch job 9363118
-Submitted batch job 9363119
-Submitted batch job 9363120
-Submitted batch job 9363121
-Submitted batch job 9363122
-Submitted batch job 9363123
-Submitted batch job 9363124
-Submitted batch job 9363125
-Submitted batch job 9363126
-Submitted batch job 9363127
-Submitted batch job 9363128
-Submitted batch job 9363129
-Submitted batch job 9363130
-Submitted batch job 9363131
-Submitted batch job 9363132
-Submitted batch job 9363133
-Submitted batch job 9363134
-Submitted batch job 9363135
-Submitted batch job 9363136
-Submitted batch job 9363137
-Submitted batch job 9363138
-Submitted batch job 9363139
-Submitted batch job 9363140
-Submitted batch job 9363141
-Submitted batch job 9363142
-Submitted batch job 9363143
-Submitted batch job 9363144
-Submitted batch job 9363145
-Submitted batch job 9363146
-Submitted batch job 9363147
-Submitted batch job 9363148
-Submitted batch job 9363149
-Submitted batch job 9363150
-Submitted batch job 9363151
-Submitted batch job 9363152
-Submitted batch job 9363153
-Submitted batch job 9363154
-Submitted batch job 9363155
-Submitted batch job 9363156
-Submitted batch job 9363157
-Submitted batch job 9363158
-Submitted batch job 9363159
-[woodzoe@tinkercliffs2 woodzoe_A2]$ squeue
-             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-           9363159  normal_q download  woodzoe PD       0:00      1 (None)
-           9363158  normal_q download  woodzoe PD       0:00      1 (None)
-           9363157  normal_q download  woodzoe PD       0:00      1 (None)
-           9363156  normal_q download  woodzoe PD       0:00      1 (None)
-           9363155  normal_q download  woodzoe PD       0:00      1 (None)
-           9363154  normal_q download  woodzoe PD       0:00      1 (None)
-           9363153  normal_q download  woodzoe PD       0:00      1 (None)
-           9363152  normal_q download  woodzoe PD       0:00      1 (None)
-           9363151  normal_q download  woodzoe PD       0:00      1 (None)
-           9363150  normal_q download  woodzoe PD       0:00      1 (None)
-           9363149  normal_q download  woodzoe PD       0:00      1 (None)
-           9363148  normal_q download  woodzoe PD       0:00      1 (None)
-           9363147  normal_q download  woodzoe PD       0:00      1 (None)
-           9363146  normal_q download  woodzoe PD       0:00      1 (None)
-           9363145  normal_q download  woodzoe PD       0:00      1 (None)
-           9363144  normal_q download  woodzoe PD       0:00      1 (None)
-           9363143  normal_q download  woodzoe PD       0:00      1 (None)
-           9363142  normal_q download  woodzoe PD       0:00      1 (None)
-           9363141  normal_q download  woodzoe PD       0:00      1 (None)
-           9363140  normal_q download  woodzoe PD       0:00      1 (None)
-           9363139  normal_q download  woodzoe PD       0:00      1 (None)
-           9363138  normal_q download  woodzoe PD       0:00      1 (None)
-           9363137  normal_q download  woodzoe PD       0:00      1 (None)
-           9363136  normal_q download  woodzoe PD       0:00      1 (None)
-           9363135  normal_q download  woodzoe PD       0:00      1 (None)
-           9363134  normal_q download  woodzoe PD       0:00      1 (None)
-           9363133  normal_q download  woodzoe PD       0:00      1 (None)
-           9363132  normal_q download  woodzoe PD       0:00      1 (None)
-           9363131  normal_q download  woodzoe PD       0:00      1 (None)
-           9363130  normal_q download  woodzoe PD       0:00      1 (None)
-           9363129  normal_q download  woodzoe PD       0:00      1 (None)
-           9363128  normal_q download  woodzoe PD       0:00      1 (None)
-           9363127  normal_q download  woodzoe PD       0:00      1 (None)
-           9363126  normal_q download  woodzoe PD       0:00      1 (None)
-           9363125  normal_q download  woodzoe PD       0:00      1 (None)
-           9363124  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363123  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363122  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363121  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363120  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363119  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363118  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363117  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363116  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363115  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363114  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363113  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363112  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363111  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363110  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363109  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363108  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363107  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363106  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363105  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363104  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363103  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363102  normal_q download  woodzoe PD       0:00      1 (Priority)
-[woodzoe@tinkercliffs2 woodzoe_A2]$ squeue
-             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
-           9363159  normal_q download  woodzoe PD       0:00      1 (None)
-           9363158  normal_q download  woodzoe PD       0:00      1 (None)
-           9363157  normal_q download  woodzoe PD       0:00      1 (None)
-           9363156  normal_q download  woodzoe PD       0:00      1 (None)
-           9363155  normal_q download  woodzoe PD       0:00      1 (None)
-           9363154  normal_q download  woodzoe PD       0:00      1 (None)
-           9363153  normal_q download  woodzoe PD       0:00      1 (None)
-           9363152  normal_q download  woodzoe PD       0:00      1 (None)
-           9363151  normal_q download  woodzoe PD       0:00      1 (None)
-           9363150  normal_q download  woodzoe PD       0:00      1 (None)
-           9363149  normal_q download  woodzoe PD       0:00      1 (None)
-           9363148  normal_q download  woodzoe PD       0:00      1 (None)
-           9363147  normal_q download  woodzoe PD       0:00      1 (None)
-           9363146  normal_q download  woodzoe PD       0:00      1 (None)
-           9363145  normal_q download  woodzoe PD       0:00      1 (None)
-           9363144  normal_q download  woodzoe PD       0:00      1 (None)
-           9363143  normal_q download  woodzoe PD       0:00      1 (None)
-           9363142  normal_q download  woodzoe PD       0:00      1 (None)
-           9363141  normal_q download  woodzoe PD       0:00      1 (None)
-           9363140  normal_q download  woodzoe PD       0:00      1 (None)
-           9363139  normal_q download  woodzoe PD       0:00      1 (None)
-           9363138  normal_q download  woodzoe PD       0:00      1 (None)
-           9363137  normal_q download  woodzoe PD       0:00      1 (None)
-           9363136  normal_q download  woodzoe PD       0:00      1 (None)
-           9363135  normal_q download  woodzoe PD       0:00      1 (None)
-           9363134  normal_q download  woodzoe PD       0:00      1 (None)
-           9363133  normal_q download  woodzoe PD       0:00      1 (None)
-           9363132  normal_q download  woodzoe PD       0:00      1 (None)
-           9363131  normal_q download  woodzoe PD       0:00      1 (None)
-           9363130  normal_q download  woodzoe PD       0:00      1 (None)
-           9363129  normal_q download  woodzoe PD       0:00      1 (None)
-           9363128  normal_q download  woodzoe PD       0:00      1 (None)
-           9363127  normal_q download  woodzoe PD       0:00      1 (None)
-           9363126  normal_q download  woodzoe PD       0:00      1 (None)
-           9363125  normal_q download  woodzoe PD       0:00      1 (None)
-           9363124  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363123  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363122  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363121  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363120  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363119  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363118  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363117  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363116  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363115  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363114  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363113  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363112  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363111  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363110  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363109  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363108  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363107  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363106  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363105  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363104  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363103  normal_q download  woodzoe PD       0:00      1 (Priority)
-           9363102  normal_q download  woodzoe PD       0:00      1 (Priority)
-[woodzoe@tinkercliffs2 woodzoe_A2]$
->
-> [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
-45
-[woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
-55
-> [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
-58
-[woodzoe@tinkercliffs2 woodzoe_A2]$ ls
-> 
+    sums <- c()
+###### store the results of the sum of the two dice in an empty vector
+
+    dice1 <- sample(1:6, size = 1, replace = TRUE)
+    dice2 <- sample(1:6, size = 1, replace = TRUE)
+###### use sample to random select a value in 1 through 6 (1:6), only choose 1 
+###### number (size=1), the same number being able to be chosen again
+###### in later roles (replace=TRUE)
+###### save it as dice1 and dice2
+  
+    sums <- dice1 + dice2
+###### add the two numbers the dice gave together and save it as sums
+
+    print(sums)
+    [1] 8
+###### print the number saved as sums
+###### Realized it needed to be in a function was not doing it right
+###### Made into function
+
+    dice_sim <- function(n) {
+          dice1 <- sample(1:6, size = n, replace = TRUE)
+          dice2 <- sample(1:6, size = n, replace = TRUE)
+          sums <- dice1 + dice2
+          return(sums)
+        }
+###### creates a function named dice_sim
+###### n being the number of times the two dice are rolled``  
+###### use sample to random select a value in 1 through 6 (1:6), choose 
+###### how many numbers n is (size=n), the same number being able to be chosen again
+###### in later roles (replace=TRUE)
+###### save it as dice1 and dice2
+###### add the two numbers the dice gave together and save it as sums
+###### return the number saved as sums
+
+    dice_sim(10000)
+###### run the function to see if it works
+
+# Question 1B
+
+    sumss <- dice_sim(10000)
+###### run and save function under sum
+
+    equal7 <- sum(sumss == 7) / length(sumss)
+    less7 <- sum(sumss < 7) / length(sumss)
+    more7 <- sum(sumss > 7) / length(sumss)
+###### counts either how many rolls added up to 7, were under 7, or over 7 
+###### divided by the total number of simulations to give the probability
+
+    print(equal7)
+    [1] 0.1675
+    print(less7)
+    [1] 0.4037
+    print(more7)
+    [1] 0.4288
+###### print all the probabilities
+
+# Question 1C
+
+    number <- 10000
+###### the number of simulations I wish to run
+
+    wins <- c()
+###### create an empty vector to save the wins
+
+    for(i in 1:number) {
+      ssumss <- dice_sim(5)
+      wins[i] <- (ssumss[1] < 7 &
+                  ssumss[2] < 7 &
+                  ssumss[3] < 7 &
+                  ssumss[4] == 7 &
+                  ssumss[5] == 7) 
+    }
+###### for each simulation in the number of simulations
+###### run the function for the 5 scenarios that occurred
+###### save the results from the function under ssumss
+###### wins will save the outcome of the simulation, i,
+###### as TRUE(if all happen) or FALSE(if even just one is off)
+
+    pvalue <- mean(wins)
+###### calculate the mean of the wins
+    
+    print(pvalue)
+    [1] 0.0018
+###### print the pvalue
+
+###### If the pvalue is less than 0.05 then it is unlikely that it is occurring due to chance
+###### If the pvalue is equal to or more than 0.05 then the outcome could be reasonably due to chance
+
+# Question 2A
+
+    grades <- read.csv(
+      "C:/Users/woodZ/IBC_2026_Wood/Assignments/A2/2214_Grades_sim.csv")
+###### load in the csv in use
+
+    final_grade <- function(student_row){
+    
+      Prac <- mean(as.numeric(student_row[2:10]))
+      Assign <- mean(as.numeric(student_row[11:12]))
+      PeerG <- mean(as.numeric(student_row[13:14]))
+
+      FinalP <- 0.05 * student_row$Project_Topic +
+        0.10 * student_row$Project_Proposal_Pres + 
+        0.425 * student_row$Project_Final_Report +
+        0.425 * student_row$Project_Final_Pres
+
+      Grade <- 0.40 * Prac +
+        0.15 * Assign +
+        0.15 * PeerG +
+        0.30 * FinalP
+        
+      return(Grade)
+    }
+
+###### make a function that uses the student row as the indicator 
+###### for the data that will need to be used
+###### find the mean of each of these graded parts using the 
+###### numbers in the student rows that are indicated
+###### calculate the final project grade using there percentages 
+###### and the parts of the student row that indicate the final project
+###### using the percentages and the numbers calculated find the overall grade
+###### output the grade
+
+###### Example:
+    final_grade(grades[1,])
+    [1] 77.85861
+###### With the final_grade function use row 1 of grades
+
+# Question 2B
+
+    grades$Final_Grade <- NA
+###### creates a new column in grades called Final_Grade 
+###### puts NA in for now because no calculations ran yet
+
+    for(i in 1:nrow(grades)){
+      grades$Final_Grade[i] <- final_grade(grades[i,])
+    }
+###### for each separate row of student in grades
+###### use the final_grade function to find the final grade of i(each student)
+###### Input the final grade from i into the Final_grade column in grades
+
+###### Question 2C
+
+###### grades$final_grade_vec <- apply(grades, 1, final_grade)
+###### tried using apply but came back with error so explored other apply options
+
+    grades$final_grade_vec <- sapply(1:nrow(grades), function(i) {
+      final_grade(grades[i,])
+    })
+    
+###### used sapply because it keeps it working as a data frame
+###### with all the rows of the students in grades, make each row become i one at a 
+###### time run the final_grade function on each students row when it its turn being i
+###### puts it in a new column called final_grades_vec
+
+    system.time(grades$final_grade_vec <- sapply(1:nrow(grades), function(i) {
+      final_grade(grades[i,])
+    }))
+    user  system  elapsed
+    0.00    0.00     0.02
+    
+    system.time(for(i in 1:nrow(grades)){
+      grades$Final_Grade[i] <- final_grade(grades[i,])
+    })
+    user  system  elapsed
+    0.01    0.00     0.03
+    
+###### Vectorizing appear to be faster but, only by a few milliseconds
+
+# Question 2D
+
+    letter_grade <- function(grade){
+      if(grade >= 90){
+        return("A")}
+      else if(grade >= 80){
+        return("B")}
+      else if(grade >= 70){
+        return("C")}
+      else if(grade >= 60){
+        return("D")}
+      else {
+        return("F")}
+    }
+###### make a function called letter_grade
+###### go through each grade calculate if it is over or equal to 90,80,70,60
+###### using else if statements
+###### if not in this realm return F
+
+###### Test:
+    letter_grade(85)
+    [1] "B"
+    letter_grade(52)
+    [1] "F"
+
+###### Assign letter grades to everyone in the table
+###### Going to use vectorizing 
+
+    grades$Letter_Grade <- sapply(grades$Final_Grade, letter_grade)
+###### Used sapply again, inputed to use the final grade column in the 
+###### table to run the letter_grade function
+
+# Question 3A
+
+    PS C:\Users\woodZ> ssh woodzoe@tinkercliffs.arc.vt.edu
+###### log in to tinkercliffs
+
+    [woodzoe@tinkercliffs2 ~]$ pwd
+###### view where I'm at
+    [woodzoe@tinkercliffs2 ~]$ cd /scratch/marquezlab/BIOL2214/
+###### navigate to the folder
+    [woodzoe@tinkercliffs2 BIOL2214]$ ls
+###### view whats in the folder
+
+# Question 3B
+
+    [woodzoe@tinkercliffs2 BIOL2214]$ mkdir woodzoe_A2
+###### make a folder to run my code in
+    [woodzoe@tinkercliffs2 BIOL2214]$ ls
+###### ensure the code is there
+    [woodzoe@tinkercliffs2 BIOL2214]$ cd woodzoe_A2/
+###### move into the folder 
+
+# Question 3C
+    [woodzoe@tinkercliffs2 woodzoe_A2]$ for sample in `cat ../SampleList.txt`; do sbatch --account biol2214 --cpus-per-task 2 --mem 8G --export sample=$sample ../download_clean_qc.sh; done
+###### for the information in SampleList.txt loop through sample
+###### do
+###### charge the job to the biol2214 account
+###### give job 2 CPUs
+###### give job 8 GB
+###### create an environment variable called sample
+###### done
+    [woodzoe@tinkercliffs2 woodzoe_A2]$ squeue
+###### watch the queue to see the jobs running
+    [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
+    45
+###### match anything with .log in ls and list the number of lines in occurs
+###### because each job gives one .log we can count if all the jobs ran
+    [woodzoe@tinkercliffs2 woodzoe_A2]$ ls *.log | wc -l
+    58
+###### all jobs ran
